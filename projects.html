@@ -125,9 +125,10 @@ footer {
       <h2 class="fw-bold mb-3">🐶 Groomie</h2>
 
       <p class="lead text-secondary">
-        A full-stack pet grooming management platform that helps
-        grooming businesses manage appointments, customers, and pets
-        through a modern web interface.
+        A live, full-stack pet grooming marketplace. Pet owners find groomers,
+        save their pets' profiles, book and pay online, message their groomer,
+        and leave reviews. Groomers manage their own profiles and bookings, and
+        an admin panel handles groomer approval and revenue.
       </p>
 
       <hr class="border-secondary">
@@ -136,11 +137,14 @@ footer {
       <h5 class="mb-3">Key Features</h5>
 
       <ul class="text-secondary">
-        <li>Secure user authentication and login system</li>
-        <li>Create, update, and manage appointments</li>
-        <li>Customer and pet profile tracking</li>
-        <li>Responsive UI for mobile and desktop</li>
-        <li>RESTful API integration</li>
+        <li>Three user roles (customer, groomer, admin) with JWT authentication and role-based access</li>
+        <li>Groomer search and filtering, booking, and saved pet profiles</li>
+        <li>Stripe payment integration for booking checkout</li>
+        <li>In-app messaging between customers and groomers, plus a notification center</li>
+        <li>Customer reviews and ratings for groomers</li>
+        <li>Admin dashboard with groomer approval workflow, revenue tracking, and date filters</li>
+        <li>Transactional email (Resend), photo uploads, and API rate limiting</li>
+        <li>Installable PWA with a mobile-first responsive design, being packaged for Google Play</li>
       </ul>
 
       <!-- TECH -->
@@ -153,6 +157,9 @@ footer {
         <span class="badge bg-info">Express</span>
         <span class="badge bg-danger">JavaScript</span>
         <span class="badge bg-primary">Tailwind CSS</span>
+        <span class="badge bg-secondary">Stripe</span>
+        <span class="badge bg-dark">Vercel</span>
+        <span class="badge bg-dark">Railway</span>
       </div>
 
       <!-- BUTTONS -->
@@ -178,7 +185,7 @@ footer {
         </a>
 
         <a
-          href="https://github.com/Jayrileyx/groomie-mern"
+          href="https://github.com/Jayrileyx/groomie-v2"
           target="_blank"
           rel="noopener"
           class="btn btn-outline-light btn-lg mb-2"
